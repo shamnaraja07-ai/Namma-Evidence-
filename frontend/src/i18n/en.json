@@ -1,0 +1,241 @@
+{
+  "appName": "Namma Evidence",
+  "appNameTa": "நம்ம ஆதாரம்",
+  "emergencyBanner": "In immediate danger? Call 112 (emergency) or 181 (women helpline).",
+  "quickExit": "Quick exit",
+  "quickExitHint": "Press Esc twice",
+  "footerDisclaimer": "Namma Evidence is a support tool, not legal advice. AI results are screening only, not proof of a crime.",
+  "langToggle": {
+    "ta": "தமிழ்",
+    "en": "English"
+  },
+  "landing": {
+    "badge": "Tamil-first • Victim-side • Pseudonymous",
+    "heroTitle": "Sollunga. Evidence-a save pannunga. Complaint ready.",
+    "heroSubtitle": "A private, encrypted assistant for anyone facing online threats, blackmail, fake profiles, or harassment. Describe what happened in Tamil, Tanglish, or English—preserve tamper-evident evidence and prepare your complaint.",
+    "startCase": "Start a private case",
+    "openCase": "Open my case",
+    "tryDemo": "Try demo case",
+    "demoBadge": "Loads a clearly labelled SYNTHETIC demo (college student, fake Instagram account, threatening messages)",
+    "howItWorksTitle": "How it works (6 calm steps)",
+    "steps": [
+      { "title": "1. Private Case ID", "desc": "Create a pseudonymous case with no phone number or email." },
+      { "title": "2. Tell Your Story", "desc": "Type or speak (Tamil/Tanglish/English) in your own words." },
+      { "title": "3. AI Screening", "desc": "Highlights threat & blackmail signals; you accept, edit, or dismiss." },
+      { "title": "4. Encrypted Vault", "desc": "Browser computes SHA-256; files are stored encrypted with AES-256-GCM." },
+      { "title": "5. Timeline & Drafts", "desc": "Organised chronology, bilingual complaint PDF, and Section 63 Part A draft." },
+      { "title": "6. Guided Next Steps", "desc": "Clear helplines and cybercrime portal checklists—nothing auto-submitted." }
+    ],
+    "privacyTitle": "Privacy & Safety Promise",
+    "privacyBullets": [
+      "Pseudonymous only: no name, phone number, email, analytics, or third-party trackers.",
+      "Zero-trust vault: passphrases use bcrypt hashes and files are AES-256-GCM encrypted at rest.",
+      "You stay in control: export everything as a ZIP or permanently erase your case anytime."
+    ]
+  },
+  "create": {
+    "title": "Consent & Private Case Setup",
+    "subtitle": "No email or phone number is collected. Your Case ID and passphrase are the only keys.",
+    "consentHeading": "What is stored & why",
+    "consentPoints": [
+      "Your incident description, timeline events, and draft documents are stored linked only to a random Case ID.",
+      "Uploaded evidence files are hashed with SHA-256 in your browser and encrypted on the server using AES-256-GCM.",
+      "Only bcrypt hashes of your passphrase and one-time recovery code are saved—we cannot read or reset them."
+    ],
+    "consentCheckbox": "I understand how my data is stored and that this tool assists me without replacing police or lawyers.",
+    "passphraseLabel": "Set a strong passphrase (minimum 10 characters)",
+    "confirmPassphraseLabel": "Confirm passphrase",
+    "retentionLabel": "Optional auto-delete retention period",
+    "retentionNever": "Keep until I delete it manually",
+    "retentionDays": "Auto-delete after {{days}} days",
+    "strength": {
+      "weak": "Weak",
+      "fair": "Fair",
+      "good": "Good",
+      "strong": "Strong"
+    },
+    "submit": "Generate Case ID & Enter Vault",
+    "creating": "Creating encrypted case...",
+    "createdTitle": "Save these credentials right now",
+    "createdWarning": "If you lose the passphrase and the recovery code, the case cannot be recovered.",
+    "caseIdLabel": "Case ID",
+    "recoveryCodeLabel": "One-Time Recovery Code",
+    "copyAll": "Copy credentials",
+    "copied": "Copied!",
+    "downloadTxt": "Download .txt backup",
+    "enterDashboard": "I saved my keys — Open Case Dashboard"
+  },
+  "login": {
+    "title": "Open My Private Case",
+    "subtitle": "Enter your pseudonymous Case ID and passphrase.",
+    "caseIdLabel": "Case ID (e.g. NE-7K4P-92QX)",
+    "passphraseLabel": "Passphrase",
+    "submit": "Unlock Case",
+    "unlocking": "Unlocking...",
+    "useRecovery": "Forgot passphrase? Use one-time recovery code",
+    "backToPassphrase": "Back to passphrase login",
+    "recoveryCodeLabel": "One-Time Recovery Code (e.g. NR-...)",
+    "newPassphraseLabel": "New Passphrase (min 10 characters)",
+    "recoverSubmit": "Reset Passphrase & Unlock"
+  },
+  "dashboard": {
+    "caseLabel": "Case",
+    "demoBanner": "SYNTHETIC DEMO CASE — Fictional college student & fake Instagram account example. Never use real intimate images here.",
+    "signOut": "Lock & Exit Case",
+    "tabs": {
+      "overview": "Overview",
+      "incident": "Incident",
+      "evidence": "Evidence",
+      "timeline": "Timeline",
+      "complaint": "Complaint",
+      "certificate": "Certificate",
+      "nextSteps": "Next steps",
+      "privacy": "Privacy"
+    }
+  },
+  "overview": {
+    "title": "Case Overview",
+    "integrityLabel": "Last Integrity Check",
+    "verifyAll": "Verify all evidence now",
+    "verifying": "Verifying...",
+    "status": {
+      "verified": "Verified",
+      "tamper_alert": "Tamper alert",
+      "unverified": "Not checked yet"
+    },
+    "counts": {
+      "incidents": "Incidents",
+      "evidence": "Evidence Files",
+      "verified": "Hash Verified",
+      "events": "Timeline Events"
+    },
+    "checklistTitle": "Readiness Checklist",
+    "checklistItems": {
+      "consentRecorded": "Privacy consent recorded",
+      "incidentDescribed": "Incident narrative saved",
+      "evidenceUploaded": "Digital evidence preserved in vault",
+      "integrityVerified": "All evidence hashes verified",
+      "timelineReviewed": "Timeline events organised",
+      "complaintDrafted": "Bilingual complaint draft prepared",
+      "section63Prepared": "Section 63 (Part A) draft prepared",
+      "nextStepsReviewed": "Next-step guidance reviewed"
+    }
+  },
+  "incident": {
+    "title": "Incident Intake & AI Screening",
+    "narrativeLabel": "Describe what happened (Tamil, Tanglish, or English)",
+    "narrativePlaceholder": "Example: @fake_id en photo vechu blackmail panranga. 10000 Rs GPay pannu illana college group la poduven nu miratturanga...",
+    "voiceStart": "Speak in Tamil (ta-IN)",
+    "voiceStop": "Stop listening",
+    "voiceUnsupported": "Voice input (Web Speech API) is not supported in this browser. You can type in Tamil, Tanglish, or English above.",
+    "typeLabel": "Incident Type",
+    "types": {
+      "threat": "Threat / Intimidation",
+      "blackmail": "Blackmail / Extortion",
+      "fake_profile": "Fake Profile / Impersonation",
+      "morphed_or_leaked_image": "Morphed or Leaked Image",
+      "stalking": "Cyberstalking / Persistent Harassment",
+      "other": "Other Online Harassment"
+    },
+    "platformLabel": "Platform (e.g. Instagram, WhatsApp, Telegram)",
+    "firstSeenLabel": "First-Seen Date",
+    "handleLabel": "Suspected Profile URL or @Username",
+    "screenOnlyBtn": "Preview AI Screening",
+    "saveBtn": "Save Incident & Screen",
+    "saving": "Screening & saving...",
+    "disclaimer": "Automated screening result, not a legal finding.",
+    "detectedLang": "Detected language",
+    "extractedTitle": "Extracted References",
+    "accept": "Accept",
+    "edit": "Edit",
+    "dismiss": "Dismiss",
+    "savedIncidentsTitle": "Saved Incidents & Reviewed Signals"
+  },
+  "evidence": {
+    "title": "Encrypted Evidence Vault",
+    "subtitle": "Files are hashed with SHA-256 in your browser before upload, verified on the server, and encrypted at rest with AES-256-GCM.",
+    "fileLabel": "Select File (PNG, JPG, WEBP, PDF, TXT, ZIP, MP3, WAV, OGG, M4A — max 25 MB)",
+    "clientHashLabel": "Browser SHA-256 Hash",
+    "platformLabel": "Platform",
+    "senderLabel": "Sender Username / Number",
+    "urlLabel": "Source URL",
+    "seenAtLabel": "Date & Time Seen",
+    "notesLabel": "Notes / Context",
+    "uploadBtn": "Verify Hash & Encrypt into Vault",
+    "uploading": "Hashing & encrypting...",
+    "verifyBtn": "Verify integrity",
+    "downloadBtn": "Download",
+    "deleteBtn": "Delete",
+    "confirmDelete": "Confirm delete",
+    "verifiedBadge": "Verified",
+    "tamperBadge": "Tamper alert",
+    "empty": "No evidence files uploaded yet."
+  },
+  "timeline": {
+    "title": "Victim-Controlled Timeline",
+    "filterPlatform": "Filter by platform",
+    "filterType": "Filter by type",
+    "all": "All",
+    "printBtn": "Print timeline",
+    "addEventBtn": "Add Timeline Event",
+    "eventTitle": "Event Title",
+    "eventDate": "Date & Time",
+    "eventType": "Event Type",
+    "eventPlatform": "Platform",
+    "eventDesc": "Details",
+    "saveEvent": "Save Event",
+    "auditTitle": "Tamper-Evident Audit Log (Hash-Chained)",
+    "verifyChainBtn": "Verify log chain",
+    "chainIntact": "Hash chain intact",
+    "chainBroken": "Chain integrity alert"
+  },
+  "complaint": {
+    "title": "Bilingual Complaint Draft (Tamil + English)",
+    "subtitle": "Generated from your saved case data. Edit every section freely before exporting.",
+    "generateBtn": "Generate / Refresh from Case Data",
+    "saveBtn": "Save Edits",
+    "exportPdfBtn": "Export Complaint PDF (Noto Sans Tamil)",
+    "complainantName": "Complainant Name (Optional / Pseudonym)",
+    "complainantCity": "City / District",
+    "recipient": "Recipient Authority"
+  },
+  "certificate": {
+    "title": "Section 63 (BSA 2023) Certificate Helper — Part A Only",
+    "legalNote": "Check the current BSA 2023 Schedule on IndiaCode and consult a lawyer.",
+    "partBNote": "Part B is to be completed by the expert / forensic examiner. Namma Evidence never generates or signs Part B.",
+    "missingWarning": "Missing recommended Part A fields:",
+    "selectEvidence": "Prefill hash from vault evidence",
+    "saveBtn": "Save Part A Draft",
+    "exportPdfBtn": "Export Part A PDF (Watermarked Draft)"
+  },
+  "nextSteps": {
+    "title": "Next-Step Guidance Wizard",
+    "disclaimer": "Namma Evidence does NOT integrate with any government portal and never auto-submits anything on your behalf.",
+    "questionsTitle": "Answer what applies to your situation",
+    "questions": {
+      "immediateDanger": "Are you in immediate physical danger or receiving active threats to visit you?",
+      "onlineThreatOrBlackmail": "Are you facing online threats, extortion, impersonation, or cyber harassment?",
+      "financialFraud": "Did you lose money or receive UPI/bank extortion demands?",
+      "intimateImageAdult": "Does this involve non-consensual intimate images of an adult (18+)?",
+      "intimateImageMinor": "Does this involve intimate images of a minor (under 18)?",
+      "collegeSetting": "Is the incident connected to a college, university, or hostel?"
+    },
+    "trackingTitle": "Personal Filing Tracker",
+    "ackLabel": "Portal Acknowledgement Number",
+    "dateLabel": "Complaint Filed Date",
+    "saveTrackerBtn": "Save Guidance & Tracker"
+  },
+  "privacy": {
+    "title": "Privacy, Export & Permanent Deletion",
+    "exportTitle": "Export Entire Case (ZIP)",
+    "exportDesc": "Downloads decrypted evidence files, timeline, audit log, complaint PDF, and Section 63 Part A PDF in one bundle.",
+    "exportBtn": "Download Full Case ZIP",
+    "consentTitle": "Your Recorded Consent",
+    "retentionTitle": "Data Retention & Auto-Delete",
+    "saveRetentionBtn": "Update Retention Policy",
+    "deleteTitle": "Permanently Delete This Case",
+    "deleteWarning": "This immediately destroys all database records and encrypted evidence files. Type your Case ID to confirm.",
+    "deleteConfirmPlaceholder": "Type Case ID (e.g. NE-...)",
+    "deleteBtn": "Permanently Delete Case"
+  }
+}

@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0A0A0A;
+    color: #F5F5F5;
+    font-family: 'Inter', 'Noto Sans Tamil', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Space Grotesk', 'Noto Sans Tamil', system-ui, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FFB020;
+    outline-offset: 2px;
+  }
+}
+
+.amber-btn {
+  @apply bg-[#FFB020] text-[#0A0A0A] font-semibold rounded-xl px-5 py-3 shadow-amberGlow hover:bg-[#ffc04d] transition disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.surface-card {
+  @apply bg-[#141414] border border-[#2A2A2A] rounded-2xl p-6;
+}
+
+.input-dark {
+  @apply w-full bg-[#0A0A0A] border border-[#2A2A2A] rounded-xl px-4 py-3 text-[#F5F5F5] placeholder-[#737373] focus:border-[#FFB020] focus:outline-none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body, .surface-card {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-color: #cccccc !important;
+  }
+  .text-\[\#A3A3A3\], .text-\[\#F5F5F5\] {
+    color: #111111 !important;
+  }
+}
